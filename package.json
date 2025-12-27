@@ -1,0 +1,28 @@
+{
+  "name": "invoice-memory-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "build": "tsc",
+  "start": "node dist/demo/runner.js",
+  "demo": "ts-node src/demo/runner.ts",
+  "dev": "nodemon --exec ts-node src/demo/runner.ts",
+  "dashboard": "ts-node src/demo/serve-dashboard.ts"
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "dotenv": "^17.2.3",
+    "uuid": "^13.0.0"
+  }
+}

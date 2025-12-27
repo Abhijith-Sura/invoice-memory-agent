@@ -28,11 +28,30 @@
       "rawText": "Rechnungsnr: INV-2024-001\nLeistungsdatum: 01.01.2024\nBestellnr: PO-A-050\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.121Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.128Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.135Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-B-001",
@@ -61,12 +80,52 @@
       "confidence": 0.74,
       "rawText": "Invoice No: PA-7781\nPO: PO-B-110\nPrices incl. VAT (MwSt. inkl.)\nTotal: 2380.00 EUR\n..."
     },
-    "proposedCorrections": [],
+    "proposedCorrections": [
+      {
+        "field": "netTotal",
+        "suggestedValue": 2016.81,
+        "reason": "VAT-inclusive pricing detected. Recalculated net amount from gross total.",
+        "confidence": 0.7,
+        "source": "vendor_memory"
+      },
+      {
+        "field": "taxTotal",
+        "suggestedValue": 383.19,
+        "reason": "VAT-inclusive pricing detected. Recalculated tax amount from gross total.",
+        "confidence": 0.7,
+        "source": "vendor_memory"
+      }
+    ],
     "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
-    "memoryUpdates": [],
-    "auditTrail": []
+    "reasoning": "⚠️  Medium confidence (70%) - escalate for human review",
+    "confidenceScore": 0.7,
+    "memoryUpdates": [
+      "netTotal",
+      "taxTotal"
+    ],
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.179Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.187Z",
+        "details": "Generated 2 proposed corrections",
+        "memoryUsed": [
+          "netTotal",
+          "taxTotal"
+        ]
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.195Z",
+        "details": "⚠️  Medium confidence (70%) - escalate for human review",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-C-001",
@@ -96,11 +155,30 @@
       "rawText": "Invoice: FC-1001\nPO: PO-C-900\n2% Skonto if paid within 10 days\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.248Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.255Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.263Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-A-002",
@@ -131,11 +209,30 @@
       "rawText": "Rechnungsnr: INV-2024-002\nLeistungsdatum: 15.01.2024\nBestellnr: PO-A-050\nHinweis: Teillieferung\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.307Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.315Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.322Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-A-003",
@@ -166,11 +263,30 @@
       "rawText": "Rechnungsnr: INV-2024-003\nLeistungsdatum: 20.01.2024\nBestellung: (keine Angabe)\nReferenz: Lieferung Januar\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.339Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.347Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.356Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-B-002",
@@ -200,11 +316,30 @@
       "rawText": "Invoice No: PA-7799\nPO: PO-B-110\nMwSt. inkl.\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.413Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.421Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.429Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-C-002",
@@ -233,12 +368,43 @@
       "confidence": 0.73,
       "rawText": "Invoice: FC-1002\nPO: PO-C-900\nService: Seefracht\n..."
     },
-    "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
-    "memoryUpdates": [],
-    "auditTrail": []
+    "proposedCorrections": [
+      {
+        "field": "lineItems[0].sku",
+        "suggestedValue": "FREIGHT",
+        "reason": "Vendor uses descriptions (Seefracht/Shipping) that map to FREIGHT SKU",
+        "confidence": 0.8,
+        "source": "vendor_memory"
+      }
+    ],
+    "requiresHumanReview": false,
+    "reasoning": "🔧 High confidence (80%) - apply corrections automatically",
+    "confidenceScore": 0.8,
+    "memoryUpdates": [
+      "lineItems[0].sku"
+    ],
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.445Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.452Z",
+        "details": "Generated 1 proposed corrections",
+        "memoryUsed": [
+          "lineItems[0].sku"
+        ]
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.459Z",
+        "details": "🔧 High confidence (80%) - apply corrections automatically",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-A-004",
@@ -269,11 +435,30 @@
       "rawText": "Rechnungsnr: INV-2024-003\nLeistungsdatum: 20.01.2024\nHinweis: erneute Zusendung\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.498Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.505Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.512Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-B-003",
@@ -302,12 +487,43 @@
       "confidence": 0.66,
       "rawText": "Invoice No: PA-7810\nPO: PO-B-111\nCurrency: EUR\n..."
     },
-    "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
-    "memoryUpdates": [],
-    "auditTrail": []
+    "proposedCorrections": [
+      {
+        "field": "currency",
+        "suggestedValue": "EUR",
+        "reason": "Currency found in rawText",
+        "confidence": 0.85,
+        "source": "correction_memory"
+      }
+    ],
+    "requiresHumanReview": false,
+    "reasoning": "🔧 High confidence (85%) - apply corrections automatically",
+    "confidenceScore": 0.85,
+    "memoryUpdates": [
+      "currency"
+    ],
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.529Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.536Z",
+        "details": "Generated 1 proposed corrections",
+        "memoryUsed": [
+          "currency"
+        ]
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.544Z",
+        "details": "🔧 High confidence (85%) - apply corrections automatically",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-B-004",
@@ -337,11 +553,30 @@
       "rawText": "Duplicate submission of PA-7810\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.560Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.569Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.577Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-C-003",
@@ -371,11 +606,30 @@
       "rawText": "Invoice: FC-1003\nPO: PO-C-901\nSlight fuel surcharge applied\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.596Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.604Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.612Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   },
   {
     "invoiceId": "INV-C-004",
@@ -405,10 +659,29 @@
       "rawText": "Invoice: FC-1004\nPO: PO-C-901\nNote: delivery confirmation pending\n..."
     },
     "proposedCorrections": [],
-    "requiresHumanReview": true,
-    "reasoning": "⚠️ DUPLICATE INVOICE - Already processed",
-    "confidenceScore": 0,
+    "requiresHumanReview": false,
+    "reasoning": "✅ No issues detected - auto-accept",
+    "confidenceScore": 1,
     "memoryUpdates": [],
-    "auditTrail": []
+    "auditTrail": [
+      {
+        "step": "recall",
+        "timestamp": "2025-12-27T15:13:20.630Z",
+        "details": "Retrieved vendor memory and 0 correction patterns",
+        "memoryUsed": []
+      },
+      {
+        "step": "apply",
+        "timestamp": "2025-12-27T15:13:20.637Z",
+        "details": "Generated 0 proposed corrections",
+        "memoryUsed": []
+      },
+      {
+        "step": "decide",
+        "timestamp": "2025-12-27T15:13:20.645Z",
+        "details": "✅ No issues detected - auto-accept",
+        "memoryUsed": []
+      }
+    ]
   }
 ]

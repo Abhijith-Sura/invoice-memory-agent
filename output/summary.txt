@@ -2,70 +2,74 @@ INVOICE MEMORY AGENT - PROCESSING SUMMARY
 ============================================================
 
 Total Invoices Processed: 12
-Auto-Accepted: 0 (0.0%)
-Escalated for Review: 12 (100.0%)
-Average Confidence Score: 0.00%
+Auto-Accepted: 11 (91.7%)
+Escalated for Review: 1 (8.3%)
+Average Confidence Score: 94.58%
 
 DETAILED RESULTS:
 ────────────────────────────────────────────────────────────
 
 Invoice: INV-A-001 (Supplier GmbH)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-B-001 (Parts AG)
   Status: ESCALATED
-  Confidence: 0.0%
-  Corrections Suggested: 0
+  Confidence: 70.0%
+  Corrections Suggested: 2
+    - netTotal: VAT-inclusive pricing detected. Recalculated net amount from gross total.
+    - taxTotal: VAT-inclusive pricing detected. Recalculated tax amount from gross total.
 
 Invoice: INV-C-001 (Freight & Co)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-A-002 (Supplier GmbH)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-A-003 (Supplier GmbH)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-B-002 (Parts AG)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-C-002 (Freight & Co)
-  Status: ESCALATED
-  Confidence: 0.0%
-  Corrections Suggested: 0
+  Status: AUTO-ACCEPTED
+  Confidence: 80.0%
+  Corrections Suggested: 1
+    - lineItems[0].sku: Vendor uses descriptions (Seefracht/Shipping) that map to FREIGHT SKU
 
 Invoice: INV-A-004 (Supplier GmbH)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-B-003 (Parts AG)
-  Status: ESCALATED
-  Confidence: 0.0%
-  Corrections Suggested: 0
+  Status: AUTO-ACCEPTED
+  Confidence: 85.0%
+  Corrections Suggested: 1
+    - currency: Currency found in rawText
 
 Invoice: INV-B-004 (Parts AG)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-C-003 (Freight & Co)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
 Invoice: INV-C-004 (Freight & Co)
-  Status: ESCALATED
-  Confidence: 0.0%
+  Status: AUTO-ACCEPTED
+  Confidence: 100.0%
   Corrections Suggested: 0
 
